@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://www.taomindapp.com/sitemap.xml
 Sitemap: https://www.taomindapp.com/library/sitemap.xml
