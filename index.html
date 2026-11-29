@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TaoMind 道心 — 每日道德经 · AI智慧指引 · Daily Tao Wisdom</title>
+<link rel="canonical" href="https://www.taomindapp.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.taomindapp.com/">
+<meta property="og:title" content="TaoMind 道心 — 每日道德经 · AI智慧指引">
+<meta property="og:image" content="https://www.taomindapp.com/assets/card-1.jpg">
 <meta name="description" content="TaoMind（道心）：把《道德经》《金刚经》的古老智慧带进日常生活。每日经文、AI 问道、修行打卡集藏卡。Ancient wisdom from the Tao Te Ching, reimagined for modern life. Free on the App Store.">
 <script>
 (function(){
@@ -71,6 +76,17 @@
   .sec-head .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze);margin-bottom:10px}
   .sec-head h2{font-size:32px;margin-bottom:12px}
   .sec-head p{color:var(--ink-soft)}
+
+  /* problem entry（首页去 library 的入口：按症状找那一章） */
+  #stuck{background:#fffdf8;border-top:1px solid var(--line)}
+  .prob-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+  .prob{display:block;text-decoration:none;color:var(--ink);background:var(--card);
+    border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-size:15.5px;font-weight:600;line-height:1.45;
+    transition:border-color .15s ease,transform .15s ease}
+  .prob:hover{border-color:var(--bronze);transform:translateY(-2px)}
+  .prob i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--ink-soft);margin-top:7px}
+  .prob-more{text-align:center;margin-top:24px;font-size:14px}
+  .prob-more a{color:var(--bronze);text-decoration:none;border-bottom:1px solid rgba(154,123,79,.35);padding-bottom:1px}
 
   /* features */
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
@@ -170,6 +186,31 @@
     <div><b>2<span class="en" style="font-size:14px">&nbsp;languages</span><span class="zh" style="font-size:14px">&nbsp;语</span></b><span class="zh">中英双语</span><span class="en">Chinese &amp; English</span></div>
   </div>
 </div>
+
+<section id="stuck">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker"><span class="zh">先说你卡在哪</span><span class="en">Start where you're stuck</span></div>
+      <h2><span class="zh">每一种卡住，都有一章对得上</span><span class="en">Every kind of stuck has a chapter that fits</span></h2>
+      <p><span class="zh">不用下载，也不用注册。点进去就是原文、白话，和今天能做的一件事。</span><span class="en">No download, no sign-up. The verse, a plain reading, and one thing to do today.</span></p>
+    </div>
+    <div class="prob-grid">
+      <a class="prob" href="library/problems/cant-sleep.html"><span class="zh">躺下三小时，脑子还在开会<i>道德经 · 第 46 章</i></span><span class="en">It's 3 a.m. and your mind is still in a meeting<i>Tao Te Ching · Ch. 46</i></span></a>
+      <a class="prob" href="library/problems/anxiety.html"><span class="zh">事情还没发生，你已经演了十遍<i>道德经 · 第 16 章</i></span><span class="en">Nothing has happened yet and you've already lived it ten times<i>Tao Te Ching · Ch. 16</i></span></a>
+      <a class="prob" href="library/problems/quit-job.html"><span class="zh">每天早上醒来第一件事，是想请假<i>道德经 · 第 44 章</i></span><span class="en">The first thought every morning is how to get out of work<i>Tao Te Ching · Ch. 44</i></span></a>
+      <a class="prob" href="library/problems/comparison.html"><span class="zh">刷了十分钟手机，心情全毁了<i>道德经 · 第 20 章</i></span><span class="en">Ten minutes of scrolling and the day is ruined<i>Tao Te Ching · Ch. 20</i></span></a>
+      <a class="prob" href="library/problems/people-pleasing.html"><span class="zh">所有人的需求都满足了，除了自己<i>道德经 · 第 13 章</i></span><span class="en">Everyone's needs met except yours<i>Tao Te Ching · Ch. 13</i></span></a>
+      <a class="prob" href="library/problems/heartbreak.html"><span class="zh">人已经走了，你还在原地<i>道德经 · 第 23 章</i></span><span class="en">They're gone and you haven't moved<i>Tao Te Ching · Ch. 23</i></span></a>
+      <a class="prob" href="library/problems/fear-of-failure.html"><span class="zh">准备了一年了，还是没开始<i>道德经 · 第 41 章</i></span><span class="en">A year of preparation and you still haven't started<i>Tao Te Ching · Ch. 41</i></span></a>
+      <a class="prob" href="library/problems/burnout.html"><span class="zh">不是想休息，是真的动不了了<i>道德经 · 第 76 章</i></span><span class="en">Not tired enough to rest. Tired enough to stop moving<i>Tao Te Ching · Ch. 76</i></span></a>
+      <a class="prob" href="library/problems/procrastination.html"><span class="zh">明天一定开始，已经说了三十个明天<i>道德经 · 第 64 章</i></span><span class="en">Tomorrow I'll start. That's thirty tomorrows now<i>Tao Te Ching · Ch. 64</i></span></a>
+      <a class="prob" href="library/problems/let-go.html"><span class="zh">你知道该结束，但就是舍不得<i>道德经 · 第 9 章</i></span><span class="en">You know it should end and you can't let go<i>Tao Te Ching · Ch. 9</i></span></a>
+      <a class="prob" href="library/problems/jealousy.html"><span class="zh">看到别人的好消息，第一反应是难受<i>道德经 · 第 24 章</i></span><span class="en">Someone else's good news and your first reaction hurts<i>Tao Te Ching · Ch. 24</i></span></a>
+      <a class="prob" href="library/problems/emptiness.html"><span class="zh">什么都有，就是觉得没意思<i>道德经 · 第 11 章</i></span><span class="en">You have everything and none of it lands<i>Tao Te Ching · Ch. 11</i></span></a>
+    </div>
+    <p class="prob-more"><a href="library/problems/"><span class="zh">还有 8 种处境 →</span><span class="en">Eight more situations →</span></a></p>
+  </div>
+</section>
 
 <section id="features">
   <div class="wrap">
