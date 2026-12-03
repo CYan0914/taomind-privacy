@@ -3,3 +3,22 @@ Allow: /
 
 Sitemap: https://www.taomindapp.com/sitemap.xml
 Sitemap: https://www.taomindapp.com/library/sitemap.xml
+
+# AI 检索/问答爬虫：允许抓取，便于在 AI 回答中引用本站内容
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
