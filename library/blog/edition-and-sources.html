@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8" />
+<script>
+(function(){
+  var l = null;
+  try { l = localStorage.getItem('tm-lang'); } catch(e){}
+  if (!l) l = ((navigator.language||'en').toLowerCase().indexOf('zh')===0) ? 'zh' : 'en';
+  document.documentElement.setAttribute('data-lang', l);
+})();
+function setLang(l){
+  document.documentElement.setAttribute('data-lang', l);
+  try { localStorage.setItem('tm-lang', l); } catch(e){}
+}
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>我们用的底本：王弼本为主，帛书本参校｜道德经怎么说 | TaoMind</title>
+<meta name="description" content="《道德经》有通行本、帛书本、楚简本三大系统，字句差别不小。这篇说明我们用哪个版本、为什么，以及“常”与“恒”这类差异是怎么处理的。" />
+<meta name="keywords" content="道德经版本,王弼本,帛书本,郭店楚简,道德经底本,常与恒" />
+<link rel="canonical" href="https://www.taomindapp.com/library/blog/edition-and-sources.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="我们用的底本：王弼本为主，帛书本参校｜道德经怎么说 | TaoMind" />
+<meta property="og:description" content="《道德经》有通行本、帛书本、楚简本三大系统，字句差别不小。这篇说明我们用哪个版本、为什么，以及“常”与“恒”这类差异是怎么处理的。" />
+<meta property="og:url" content="https://www.taomindapp.com/library/blog/edition-and-sources.html" />
+<link rel="icon" href="../favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "我们用的底本：王弼本为主，帛书本参校｜道德经怎么说",
+  "description": "《道德经》有通行本、帛书本、楚简本三大系统，字句差别不小。这篇说明我们用哪个版本、为什么，以及“常”与“恒”这类差异是怎么处理的。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "TaoMind"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.taomindapp.com/library/blog/edition-and-sources.html"
+  },
+  "inLanguage": [
+    "zh-CN",
+    "en"
+  ],
+  "keywords": "道德经版本,王弼本,帛书本,郭店楚简,道德经底本,常与恒"
+}
+</script>
+<style>
+:root { --ink:#2b2b26; --paper:#faf8f2; --muted:#6b6a63; --accent:#4a6b4a; --line:#e2ded2; }
+* { box-sizing:border-box; } html,body { margin:0; padding:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; line-height:1.65; }
+.container { max-width:760px; margin:0 auto; padding:2.5rem 1.5rem 4rem; }
+header.site { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+.logo { font-size:1.1rem; font-weight:700; color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:.5rem; }
+.logo img { width:26px; height:26px; border-radius:50%; }
+nav.top a { color:var(--accent); text-decoration:none; font-size:.9rem; margin-left:1rem; }
+.crumb { font-size:.85rem; color:var(--muted); margin:1.2rem 0 .2rem; }
+.crumb a { color:var(--muted); text-decoration:none; }
+h1 { font-size:2rem; line-height:1.25; margin:.4rem 0 .6rem; }
+.sub-pain { color:var(--muted); font-size:1.02rem; margin:.2rem 0 0; }
+.verse { font-family:Georgia,'Times New Roman',serif; font-size:1.45rem; line-height:1.6; font-style:normal; font-weight:600; color:#33302a; background:#f1ede1; border-left:4px solid var(--accent); padding:1.4rem 1.6rem; border-radius:0 8px 8px 0; margin:1.8rem 0; }
+.verse-src { display:block; margin-top:.8rem; font-size:.95rem; font-weight:400; color:var(--muted); }
+h2 { font-size:1.15rem; margin:2rem 0 .5rem; color:var(--accent); letter-spacing:.02em; }
+.commentary p { margin:.7rem 0; }
+.keyline { margin:1.4rem 0; padding:.9rem 1.1rem; border:1px dashed var(--accent); border-radius:8px; font-weight:700; color:var(--accent); text-align:center; }
+.action-box { margin:0 0 1rem; padding:1.2rem 1.4rem; background:#f1ede1; border-radius:8px; color:#44403a; }
+.cta { margin-top:3rem; text-align:center; background:#f1ede1; border-radius:10px; padding:1.6rem; }
+.cta a.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:.7rem 1.6rem; border-radius:999px; font-weight:600; }
+.cta p { color:var(--muted); font-size:.9rem; margin:.6rem 0 0; }
+.list-group { margin:1.2rem 0; }
+.list-group h3 { font-size:1.05rem; margin:.6rem 0; color:var(--accent); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:.5rem; }
+.grid a { color:var(--ink); text-decoration:none; font-size:.92rem; padding:.35rem .6rem; border:1px solid var(--line); border-radius:6px; background:#fff; }
+.grid a:hover { border-color:var(--accent); color:var(--accent); }
+footer.site { margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+html[data-lang="zh"] .en { display:none !important; }
+html[data-lang="en"] .zh { display:none !important; }
+.lang-sw { display:inline-flex; gap:4px; margin-left:12px; vertical-align:middle; }
+.lang-sw button { background:none; border:1px solid var(--line); border-radius:6px; padding:2px 9px; font-size:12px; cursor:pointer; color:var(--muted); font-family:inherit; }
+html[data-lang="zh"] .lang-sw [data-lang="zh"],
+html[data-lang="en"] .lang-sw [data-lang="en"] { background:var(--accent); color:#fff; border-color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="container">
+<header class="site">
+  <a class="logo" href="../index.html"><img src="../favicon.png" alt="" />TaoMind</a>
+  <nav class="top"><a href="../index.html"><span class="zh">全部经文</span><span class="en">All Chapters</span></a><a href="index.html"><span class="zh">博客</span><span class="en">Blog</span></a><a href="https://apps.apple.com/app/id6792008756"><span class="zh">下载 App</span><span class="en">Get the App</span></a><span class="lang-sw"><button data-lang="zh" onclick="setLang('zh')">中</button><button data-lang="en" onclick="setLang('en')">EN</button></span></nav>
+</header>
+<p class="crumb"><a href="../index.html"><span class="zh">首页</span><span class="en">Home</span></a> › <a href="index.html"><span class="zh">博客</span><span class="en">Blog</span></a></p>
+<h1><span class="zh">我们用的底本：王弼本为主，帛书本参校</span><span class="en">Our text: Wang Bi as the base, the silk manuscripts for comparison</span></h1>
+<p class="sub-pain"><span class="zh">搜“道德经原文”出来好几个版本，不知道该信哪个</span><span class="en">Searching for the original text and getting several versions, unsure which to trust</span></p>
+<blockquote class="verse"><span class="zh">道可道，非常道；名可名，非常名。</span><span class="en">The Tao that can be spoken is not the eternal Tao. The name that can be named is not the eternal name.</span><span class="verse-src"><span class="zh">——《道德经》第一章（通行本）</span><span class="en">— Tao Te Ching, Chapter 1 (received text)</span></span></blockquote>
+<h2><span class="zh">老子怎么说</span><span class="en">What Lao Tzu says</span></h2>
+<div class="commentary">
+<p><span class="zh">《道德经》不是一部只有一个版本的書。今天能看到的文本，大致分三支，字句差别不小，有些地方连意思都会走偏。</span></p>
+<p><span class="zh">第一支是通行本，最流行的是王弼注本。三国时期王弼作注，后世翻刻无数，我们平时背的“道可道，非常道”就出自这一支。</span></p>
+<p><span class="zh">第二支是帛书本。1973 年长沙马王堆三号汉墓出土，抄写年代约在汉初，分甲、乙两本。它最出名的差别有两处：一是“道，可道也，非恒道也”——用的是“恒”不是“常”；二是顺序反过来，德经在前、道经在后。</span></p>
+<p><span class="zh">第三支是楚简本。1993 年湖北荆门郭店一号楚墓出土，年代更早，约战国中期，但只有今本的三分之一左右，且分三组，顺序也不同。</span></p>
+<p><span class="zh">三支之间最大的差异，往往出在一个字上。“常”与“恒”就是典型。通行本作“常”，帛书本作“恒”。有学者认为原本是“恒”，汉代避汉文帝刘恒的名讳，改成了“常”。这个说法流传很广，但也不是定论——楚简本里这一章恰好残缺，没法直接验证。</span></p>
+<p><span class="zh">我们选王弼本作为底本，理由很实际：它流传最广、注家最多、读者最容易对照；多数人搜索“道德经第几章原文”，期待看到的就是这一支。如果改用帛书本，读者拿着别的资料会对不上，反而增加理解成本。</span></p>
+<p><span class="zh">但我们做了两件事。一是在每章的导读里，遇到影响理解的异文会点出来，比如某章帛书本多一个“也”字、某句顺序不同。二是不把通行本的读法说成唯一读法。</span></p>
+<p><span class="zh">有一点要说明：我们不做校勘学。真正做这行的人，会逐字比对十几个版本、标注每一处异文的出处，那是学术工作。我们做的事更简单——给普通读者一个能读下去、且知道“这里可能有别的说法”的版本。</span></p>
+<p><span class="zh">如果你要深入，建议的路径是：先读王弼本通一遍，再找陈鼓应的《老子今注今译》看异文说明，最后有兴趣再看帛书乙本。顺序反了容易卡住。</span></p>
+<p><span class="zh">今天可以做的一件事：翻到你最熟的那一章，去搜一下它的帛书本写法，看看有没有哪个字和你记忆里不一样。多数人第一次做这件事，都会愣一下。</span></p>
+
+</div>
+<div class="keyline"><span class="zh">我们不做校勘学，我们做的是让普通读者读得下去</span><span class="en">This is not textual criticism. It is making the text readable</span></div>
+<h2><span class="zh">今天可以做的一件事</span><span class="en">One thing to do today</span></h2>
+<div class="action-box"><span class="zh">翻到最熟的那一章，搜一下它的帛书本写法，看有没有哪个字和你记得的不一样</span><span class="en">Pick the chapter you know best, look up its silk-manuscript wording, and see if any character differs from memory</span></div>
+<div style="margin:2.5rem 0 0;padding:1.2rem 1.25rem;border:1px solid #e3ddd0;border-radius:10px;background:#fbf9f4;">
+  <p style="margin:0;font-size:1.02rem;color:#3d372c;"><span class="zh">每天一封，七天：一章经文 + 一个今天就能做完的动作。</span><span class="en">One email a morning for seven days: a chapter, and one small thing to do with it.</span></p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/zjsxzhj" method="post" style="display:flex;gap:.5rem;flex-wrap:wrap;margin:.75rem 0 0;">
+    <input type="email" name="email" required placeholder="you@example.com" aria-label="Email" style="flex:1 1 220px;padding:.6rem .75rem;border:1px solid #d8d1c4;border-radius:8px;font-family:inherit;font-size:.95rem;">
+    <button type="submit" style="padding:.6rem 1.2rem;border:0;border-radius:8px;background:#8a6d3b;color:#fff;font-family:inherit;font-size:.95rem;font-weight:600;cursor:pointer;"><span class="zh">开始第一天 →</span><span class="en">Start day one →</span></button>
+  </form>
+  <p style="margin:.55rem 0 0;font-size:.8rem;color:#8a8175;"><span class="zh">免费，随时可退订。</span><span class="en">Free. Unsubscribe any time.</span></p>
+</div>
+<div class="cta">
+  <a class="btn" id="pocket-btn" href="https://apps.apple.com/app/id6792008756" data-cn-href="../tao-te-ching/read.html"><span class="zh">读全文 →</span><span class="en">Read the full text →</span></a>
+  <p id="pocket-note"><span class="zh">TaoMind：写下你的处境，给你对症的那一章，每天一句，连续打卡 7 天免费得 7 天 Pro。</span><span class="en">TaoMind: describe your situation, get the chapter that fits, one verse a day. Seven days in a row earns a week of Pro.</span></p>
+</div>
+<div class="list-group">
+  <h3><span class="zh">也许你还在困扰</span><span class="en">You might also be stuck on</span></h3>
+  <div class="grid"><a href="../problems/dao-ke-dao-anxiety.html"><span class="zh">道理我都懂，为什么还是焦虑</span><span class="en">You know all the principles. Why are you still anxious?</span></a><a href="../problems/cant-sleep.html"><span class="zh">躺下三小时，脑子还在开会</span><span class="en">It&amp;#x27;s 3 a.m. and your mind is still in a meeting</span></a><a href="../problems/burnout.html"><span class="zh">不是想休息，是真的动不了了</span><span class="en">Not tired enough to rest. Tired enough to stop moving</span></a></div>
+</div><footer class="site">
+  <span>© 2026 TaoMind</span>
+  <span><a href="index.html"><span class="zh">博客</span><span class="en">Blog</span></a></span>
+</footer>
+</div>
+<script>
+(function(){
+  try {
+    var tz = '';
+    try { tz = (Intl.DateTimeFormat().resolvedOptions.timeZone || '').toLowerCase(); } catch(e){}
+    var lang = (navigator.language || '').toLowerCase();
+    var cn = lang === 'zh' || lang === 'zh-cn' || lang === 'zh_cn';
+    if (!cn) return;
+    var btn = document.getElementById('pocket-btn');
+    if (!btn) return;
+    btn.setAttribute('href', btn.getAttribute('data-cn-href'));
+  } catch(err){}
+})();
+</script>
+</body>
+</html>
