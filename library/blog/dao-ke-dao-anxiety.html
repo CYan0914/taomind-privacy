@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8" />
+<script>
+(function(){
+  var l = null;
+  try { l = localStorage.getItem('tm-lang'); } catch(e){}
+  if (!l) l = ((navigator.language||'en').toLowerCase().indexOf('zh')===0) ? 'zh' : 'en';
+  document.documentElement.setAttribute('data-lang', l);
+})();
+function setLang(l){
+  document.documentElement.setAttribute('data-lang', l);
+  try { localStorage.setItem('tm-lang', l); } catch(e){}
+}
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>道理我都懂，为什么还是焦虑｜道德经第1章怎么说 | TaoMind</title>
+<meta name="description" content="“道理我都懂，就是做不到。”老子在《道德经》第一章早就点破了这条河：能说出口的道理，都不是真正的道理。附三个回到身体的具体问题。" />
+<meta name="keywords" content="道德经第一章解读,知道却做不到,焦虑怎么办,道可道非常道是什么意思" />
+<link rel="canonical" href="https://www.taomindapp.com/library/blog/dao-ke-dao-anxiety.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="道理我都懂，为什么还是焦虑｜道德经第1章怎么说 | TaoMind" />
+<meta property="og:description" content="“道理我都懂，就是做不到。”老子在《道德经》第一章早就点破了这条河：能说出口的道理，都不是真正的道理。附三个回到身体的具体问题。" />
+<meta property="og:url" content="https://www.taomindapp.com/library/blog/dao-ke-dao-anxiety.html" />
+<link rel="icon" href="../favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "道理我都懂，为什么还是焦虑｜道德经第1章怎么说",
+  "description": "“道理我都懂，就是做不到。”老子在《道德经》第一章早就点破了这条河：能说出口的道理，都不是真正的道理。附三个回到身体的具体问题。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "TaoMind"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.taomindapp.com/library/blog/dao-ke-dao-anxiety.html"
+  },
+  "inLanguage": [
+    "zh-CN",
+    "en"
+  ],
+  "keywords": "道德经第一章解读,知道却做不到,焦虑怎么办,道可道非常道是什么意思"
+}
+</script>
+<style>
+:root { --ink:#2b2b26; --paper:#faf8f2; --muted:#6b6a63; --accent:#4a6b4a; --line:#e2ded2; }
+* { box-sizing:border-box; } html,body { margin:0; padding:0; background:var(--paper); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif; line-height:1.65; }
+.container { max-width:760px; margin:0 auto; padding:2.5rem 1.5rem 4rem; }
+header.site { display:flex; align-items:baseline; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-bottom:1rem; border-bottom:1px solid var(--line); }
+.logo { font-size:1.1rem; font-weight:700; color:var(--ink); text-decoration:none; display:flex; align-items:center; gap:.5rem; }
+.logo img { width:26px; height:26px; border-radius:50%; }
+nav.top a { color:var(--accent); text-decoration:none; font-size:.9rem; margin-left:1rem; }
+.crumb { font-size:.85rem; color:var(--muted); margin:1.2rem 0 .2rem; }
+.crumb a { color:var(--muted); text-decoration:none; }
+h1 { font-size:2rem; line-height:1.25; margin:.4rem 0 .6rem; }
+.sub-pain { color:var(--muted); font-size:1.02rem; margin:.2rem 0 0; }
+.verse { font-family:Georgia,'Times New Roman',serif; font-size:1.45rem; line-height:1.6; font-style:normal; font-weight:600; color:#33302a; background:#f1ede1; border-left:4px solid var(--accent); padding:1.4rem 1.6rem; border-radius:0 8px 8px 0; margin:1.8rem 0; }
+.verse-src { display:block; margin-top:.8rem; font-size:.95rem; font-weight:400; color:var(--muted); }
+h2 { font-size:1.15rem; margin:2rem 0 .5rem; color:var(--accent); letter-spacing:.02em; }
+.commentary p { margin:.7rem 0; }
+.keyline { margin:1.4rem 0; padding:.9rem 1.1rem; border:1px dashed var(--accent); border-radius:8px; font-weight:700; color:var(--accent); text-align:center; }
+.action-box { margin:0 0 1rem; padding:1.2rem 1.4rem; background:#f1ede1; border-radius:8px; color:#44403a; }
+.cta { margin-top:3rem; text-align:center; background:#f1ede1; border-radius:10px; padding:1.6rem; }
+.cta a.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:.7rem 1.6rem; border-radius:999px; font-weight:600; }
+.cta p { color:var(--muted); font-size:.9rem; margin:.6rem 0 0; }
+.list-group { margin:1.2rem 0; }
+.list-group h3 { font-size:1.05rem; margin:.6rem 0; color:var(--accent); }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:.5rem; }
+.grid a { color:var(--ink); text-decoration:none; font-size:.92rem; padding:.35rem .6rem; border:1px solid var(--line); border-radius:6px; background:#fff; }
+.grid a:hover { border-color:var(--accent); color:var(--accent); }
+footer.site { margin-top:3rem; padding-top:1.2rem; border-top:1px solid var(--line); color:var(--muted); font-size:.85rem; display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+html[data-lang="zh"] .en { display:none !important; }
+html[data-lang="en"] .zh { display:none !important; }
+.lang-sw { display:inline-flex; gap:4px; margin-left:12px; vertical-align:middle; }
+.lang-sw button { background:none; border:1px solid var(--line); border-radius:6px; padding:2px 9px; font-size:12px; cursor:pointer; color:var(--muted); font-family:inherit; }
+html[data-lang="zh"] .lang-sw [data-lang="zh"],
+html[data-lang="en"] .lang-sw [data-lang="en"] { background:var(--accent); color:#fff; border-color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="container">
+<header class="site">
+  <a class="logo" href="../index.html"><img src="../favicon.png" alt="" />TaoMind</a>
+  <nav class="top"><a href="../index.html"><span class="zh">全部经文</span><span class="en">All Chapters</span></a><a href="index.html"><span class="zh">博客</span><span class="en">Blog</span></a><a href="https://apps.apple.com/app/id6792008756"><span class="zh">下载 App</span><span class="en">Get the App</span></a><span class="lang-sw"><button data-lang="zh" onclick="setLang('zh')">中</button><button data-lang="en" onclick="setLang('en')">EN</button></span></nav>
+</header>
+<p class="crumb"><a href="../index.html"><span class="zh">首页</span><span class="en">Home</span></a> › <a href="index.html"><span class="zh">博客</span><span class="en">Blog</span></a></p>
+<h1><span class="zh">道理我都懂，为什么还是焦虑</span><span class="en">You know all the principles. Why are you still anxious?</span></h1>
+<p class="sub-pain"><span class="zh">明明道理都懂，焦虑时却一个都用不上</span><span class="en">You know all the principles, and none of them work when anxiety hits</span></p>
+<blockquote class="verse"><span class="zh">道可道，非常道。名可名，非常名。</span><span class="en">The Tao that can be spoken is not the eternal Tao. The name that can be named is not the eternal name.</span><span class="verse-src"><span class="zh">——《道德经》第一章</span><span class="en">— Tao Te Ching, Chapter 1</span></span></blockquote>
+<h2><span class="zh">老子怎么说</span><span class="en">What Lao Tzu says</span></h2>
+<div class="commentary">
+<p><span class="zh">“道理我都懂，就是做不到。”这句话我听得太多了。失眠的人知道熬夜伤身，焦虑的人知道想多无益，想辞职的人知道骑驴找马最稳。知道归知道，身体不认账。</span></p>
+<p><span class="zh">老子第一章开头：“道可道，非常道。名可名，非常名。”说得出口的道理，都不是那个真正的道理。</span></p>
+<p><span class="zh">听着像绕口令。我第一次读也这么觉得，后来才发现它很实在：语言是对现实的压缩，地图不是领土。“不要焦虑”四个字，不等于不焦虑这件事。你把地图背下来了，路一步没走。</span></p>
+<p><span class="zh">心理学有个对应的说法：懂道理和做得到，分属两套系统。理解靠前额叶，冷静、能总结；焦虑住在杏仁核，反应快、不讲理，只认身体信号。一边记了一百条，一边一条没听进去。所以越懂，焦虑时越难受——“我都明白，怎么还这样？”这句自责，反倒又添一把火。</span></p>
+<p><span class="zh">第一章后半段给了方向：“故常无，欲以观其妙；常有，欲以观其徼。”别跟念头辩论，看念头本身。</span></p>
+<p><span class="zh">下次焦虑上来，先别讲道理。停十秒，问三个具体问题：肩膀紧还是松？呼吸在胸口还是肚子？窗外有什么声音？都不需要懂道理，只需要回到身体。身体是杏仁核唯一听得懂的话。</span></p>
+<p><span class="zh">第一章不是让你扔掉道理，是提醒：道理的终点，是此刻正在发生的东西。</span></p>
+
+</div>
+<div class="keyline"><span class="zh">地图不是领土</span><span class="en">The map is not the territory</span></div>
+<h2><span class="zh">今天可以做的一件事</span><span class="en">One thing to do today</span></h2>
+<div class="action-box"><span class="zh">下次想拿手机刷掉焦虑，先放下，做三次深呼吸，再问一句——身体哪个部位最紧？</span><span class="en">Next time you reach for your phone to scroll the anxiety away, put it down, take three breaths, and ask: which part of my body is tightest right now?</span></div>
+<div style="margin:2.5rem 0 0;padding:1.2rem 1.25rem;border:1px solid #e3ddd0;border-radius:10px;background:#fbf9f4;">
+  <p style="margin:0;font-size:1.02rem;color:#3d372c;"><span class="zh">每天一封，七天：一章经文 + 一个今天就能做完的动作。</span><span class="en">One email a morning for seven days: a chapter, and one small thing to do with it.</span></p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/zjsxzhj" method="post" style="display:flex;gap:.5rem;flex-wrap:wrap;margin:.75rem 0 0;">
+    <input type="email" name="email" required placeholder="you@example.com" aria-label="Email" style="flex:1 1 220px;padding:.6rem .75rem;border:1px solid #d8d1c4;border-radius:8px;font-family:inherit;font-size:.95rem;">
+    <button type="submit" style="padding:.6rem 1.2rem;border:0;border-radius:8px;background:#8a6d3b;color:#fff;font-family:inherit;font-size:.95rem;font-weight:600;cursor:pointer;"><span class="zh">开始第一天 →</span><span class="en">Start day one →</span></button>
+  </form>
+  <p style="margin:.55rem 0 0;font-size:.8rem;color:#8a8175;"><span class="zh">免费，随时可退订。</span><span class="en">Free. Unsubscribe any time.</span></p>
+</div>
+<div class="cta">
+  <a class="btn" id="pocket-btn" href="https://apps.apple.com/app/id6792008756" data-cn-href="../tao-te-ching/chapter-1.html"><span class="zh">在网页里读第一章 →</span><span class="en">Read Chapter 1 here →</span></a>
+  <p id="pocket-note"><span class="zh">TaoMind：写下你的处境，给你对症的那一章，每天一句，连续打卡 7 天免费得 7 天 Pro。</span><span class="en">TaoMind: describe your situation, get the chapter that fits, one verse a day. Seven days in a row earns a week of Pro.</span></p>
+</div>
+<div class="list-group">
+  <h3><span class="zh">也许你还在困扰</span><span class="en">You might also be stuck on</span></h3>
+  <div class="grid"><a href="../problems/burnout.html"><span class="zh">不是想休息，是真的动不了了</span><span class="en">Not tired enough to rest. Tired enough to stop moving</span></a><a href="../problems/quit-job.html"><span class="zh">每天早上醒来第一件事，是想请假</span><span class="en">The first thought every morning is how to get out of work</span></a><a href="../problems/cant-sleep.html"><span class="zh">躺下三小时，脑子还在开会</span><span class="en">It&#x27;s 3 a.m. and your mind is still in a meeting</span></a></div>
+</div><footer class="site">
+  <span>© 2026 TaoMind</span>
+  <span><a href="index.html"><span class="zh">博客</span><span class="en">Blog</span></a></span>
+</footer>
+</div>
+<script>
+(function(){
+  try {
+    var tz = '';
+    try { tz = (Intl.DateTimeFormat().resolvedOptions.timeZone || '').toLowerCase(); } catch(e){}
+    var lang = (navigator.language || '').toLowerCase();
+    var cn = lang === 'zh' || lang === 'zh-cn' || lang === 'zh_cn';
+    if (!cn) return;
+    var btn = document.getElementById('pocket-btn');
+    if (!btn) return;
+    btn.setAttribute('href', btn.getAttribute('data-cn-href'));
+  } catch(err){}
+})();
+</script>
+</body>
+</html>
