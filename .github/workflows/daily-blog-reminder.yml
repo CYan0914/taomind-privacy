@@ -13,6 +13,7 @@ jobs:
   remind:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: 今天是否已有提醒 issue
         id: check
         env:
